@@ -4,7 +4,7 @@ The best apps for your Mac, hand-picked and sorted by the same categories as the
 
 **[Submit your app](https://macbrowse.com/submit?ref=github)** · [Browse all apps](https://macbrowse.com/browse?ref=github) · [Weekly newsletter](https://macbrowse.com/newsletter?ref=github)
 
-1012 apps, updated every day from [Mac Browse](https://macbrowse.com/?ref=github).
+1013 apps, updated every day from [Mac Browse](https://macbrowse.com/?ref=github).
 
 **Categories:** [Business](#business) · [Developer Tools](#developer-tools) · [Education](#education) · [Entertainment](#entertainment) · [Finance](#finance) · [Games](#games) · [Graphics & Design](#graphics--design) · [Health & Fitness](#health--fitness) · [Lifestyle](#lifestyle) · [Medical](#medical) · [Music](#music) · [News](#news) · [Photo & Video](#photo--video) · [Productivity](#productivity) · [Reference](#reference) · [Social Networking](#social-networking) · [Utilities](#utilities)
 
@@ -588,7 +588,7 @@ The best apps for your Mac, hand-picked and sorted by the same categories as the
 | [Daily Writing Minutes](https://macbrowse.com/productivity/daily-writing-minutes?ref=github) | A writing timer for Mac that only counts the minutes you actually write | Freemium |
 | [Deadline Bar](https://macbrowse.com/productivity/deadline-bar?ref=github) | A menu bar countdown for every deadline on your Mac | Freemium |
 | [Desk Profiles](https://macbrowse.com/productivity/desk-profiles?ref=github) | Your desk, set when you dock | Paid |
-| [DeskBlur: Focus & Productivity](https://macbrowse.com/productivity/deskblur-focus-productivity?ref=github) | A Mac focus tool that blurs surrounding windows for deep work | Free |
+| [DeskBlur: Focus & Productivity](https://macbrowse.com/productivity/deskblur-focus-productivity?ref=github) | A Mac focus tool that blurs surrounding windows for deep work | Paid |
 | [Dia](https://macbrowse.com/productivity/dia?ref=github) | A free web browser for Mac built around focused work and quick answers | Free |
 | [Dictiq](https://macbrowse.com/productivity/dictiq?ref=github) | Dictation that keeps your words on your machine. | Freemium |
 | [Dictly](https://macbrowse.com/productivity/dictly?ref=github) | Offline dictation for Mac that turns your speech into clean, formatted text | Freemium |
@@ -809,6 +809,7 @@ The best apps for your Mac, hand-picked and sorted by the same categories as the
 | [Wino Mail](https://macbrowse.com/productivity/wino-mail?ref=github) | Free email client for Mac with calendar, contacts and to-dos built in | Free |
 | [Winq](https://macbrowse.com/productivity/winq?ref=github) | Menu bar app for Mac that focuses the display or window you look at using the webcam | Subscription |
 | [Wishbar](https://macbrowse.com/productivity/wishbar?ref=github) | Wish for a small Mac app. Your own AI builds it. | Paid |
+| [Wisp](https://macbrowse.com/productivity/wisp?ref=github) | Live captions that show you what to say next | Freemium |
 | [Wispr Flow](https://macbrowse.com/productivity/wispr-flow?ref=github) | Voice dictation for Mac that cleans up your words with AI as you speak | Free |
 | [Wooshy](https://macbrowse.com/productivity/wooshy?ref=github) | Type. Return. Done. | Freemium |
 | [Wormhole](https://macbrowse.com/productivity/wormhole?ref=github) | A window from your other Mac, as a window on this one. | Paid |
