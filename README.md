@@ -4,7 +4,7 @@ The best apps for your Mac, hand-picked and sorted by the same categories as the
 
 **[Submit your app](https://macbrowse.com/submit?ref=github)** · [Browse all apps](https://macbrowse.com/browse?ref=github) · [Weekly newsletter](https://macbrowse.com/newsletter?ref=github)
 
-1013 apps, updated every day from [Mac Browse](https://macbrowse.com/?ref=github).
+1028 apps, updated every day from [Mac Browse](https://macbrowse.com/?ref=github).
 
 **Categories:** [Business](#business) · [Developer Tools](#developer-tools) · [Education](#education) · [Entertainment](#entertainment) · [Finance](#finance) · [Games](#games) · [Graphics & Design](#graphics--design) · [Health & Fitness](#health--fitness) · [Lifestyle](#lifestyle) · [Medical](#medical) · [Music](#music) · [News](#news) · [Photo & Video](#photo--video) · [Productivity](#productivity) · [Reference](#reference) · [Social Networking](#social-networking) · [Utilities](#utilities)
 
@@ -15,7 +15,7 @@ The best apps for your Mac, hand-picked and sorted by the same categories as the
 | [Cuewake](https://macbrowse.com/productivity/cuewake?ref=github) | Leave it here. Find it when you’re back. | Paid |
 | [Diskdiary](https://macbrowse.com/utilities/diskdiary?ref=github) | Track disk space for free. See what grew on your Mac. | Freemium |
 | [Heron Markdown Editor](https://macbrowse.com/productivity/heron-markdown-editor?ref=github) | Markdown, beautifully rendered. Edit in place. | Paid |
-| [NotchClippy](https://macbrowse.com/productivity/notchclippy?ref=github) | Clipboard, screenshots, notes and files in your Mac's notch | Paid |
+| [NotchClippy](https://macbrowse.com/productivity/notchclippy?ref=github) | A notch for every kind of Mac user. Pick a pack for your day | Paid |
 | [Quick Note](https://macbrowse.com/productivity/quick-note?ref=github) | Sticky Notes for Mac | Freemium |
 | [Savvyshot](https://macbrowse.com/productivity/savvyshot?ref=github) | Screenshot editor for Mac that adds backgrounds, shadows, borders and redactions | Freemium |
 | [Soundlane](https://macbrowse.com/utilities/soundlane?ref=github) | Send each Mac app's sound to a different speaker or headphones | Paid |
@@ -49,6 +49,7 @@ The best apps for your Mac, hand-picked and sorted by the same categories as the
 | [Output Messenger](https://macbrowse.com/business/output-messenger?ref=github) | Team chat app for Mac with file sharing, calls and a self-hosted server | Freemium |
 | [Parrot](https://macbrowse.com/business/parrot?ref=github) | Free AI meeting recorder for Mac with live answers from your own documents | Free |
 | [PDFgear: PDF Editor & Reader](https://macbrowse.com/business/pdfgear-pdf-editor-reader?ref=github) | Free PDF editor for Mac to annotate, sign, convert and merge files | Free |
+| [Reopen](https://macbrowse.com/productivity/reopen?ref=github) | PDF to Excel and Word, with the printed totals checked. | Freemium |
 | [Shadow](https://macbrowse.com/business/shadow?ref=github) | AI meeting assistant for Mac that records calls without joining as a bot | Freemium |
 | [SoloPerm](https://macbrowse.com/business/soloperm?ref=github) | Local-first bookkeeping and invoicing for Mac, without subscriptions or cloud accounts. | Freemium |
 | [threadfork](https://macbrowse.com/business/threadfork?ref=github) | Private AI meeting notes for Mac, transcribed locally with no bot | Subscription |
@@ -125,7 +126,7 @@ The best apps for your Mac, hand-picked and sorted by the same categories as the
 | [MacVisor](https://macbrowse.com/developer-tools/macvisor?ref=github) | macOS virtualization platform for Apple Silicon Macs | Freemium |
 | [ManyAgents](https://macbrowse.com/developer-tools/manyagents?ref=github) | Run a team of Claude Code and Codex agents from one Mac window | Freemium |
 | [MCP Beast: Local Gateway](https://macbrowse.com/developer-tools/mcp-beast-local-gateway?ref=github) | Local MCP gateway for Mac that routes all your AI tool servers through one endpoint | Free |
-| [Meldom](https://macbrowse.com/developer-tools/meldom?ref=github) | Run your AI coding agents as one team, in parallel | Paid |
+| [Meldom](https://macbrowse.com/developer-tools/meldom?ref=github) | Your AI coding agents, working as one team. | Paid |
 | [Meva](https://macbrowse.com/developer-tools/meva?ref=github) | Native Markdown viewer for Mac that reads AI-generated docs in a flash | Freemium |
 | [Mockup Kit](https://macbrowse.com/developer-tools/mockup-kit?ref=github) | Design iPhone App Store screenshot mockups on your Mac without Figma | Subscription |
 | [Nexus Shell](https://macbrowse.com/developer-tools/nexus-shell?ref=github) | SSH, SFTP, Docker and server monitoring in one native Mac window | Freemium |
@@ -157,6 +158,7 @@ The best apps for your Mac, hand-picked and sorted by the same categories as the
 | [ServerBuddy](https://macbrowse.com/developer-tools/serverbuddy?ref=github) | Manage Linux servers over SSH from a native Mac app, no agent required | Freemium |
 | [ServerDog](https://macbrowse.com/developer-tools/serverdog?ref=github) | Server management and site deployment app for Mac, over your own SSH | Paid |
 | [Sextant](https://macbrowse.com/developer-tools/sextant?ref=github) | Know which App Store searches your app can win | Subscription |
+| [Sitely](https://macbrowse.com/graphics-design/sitely?ref=github) | AI (MCP) + Visual Website Builder for Mac and iPad | Paid |
 | [SmoothCSV](https://macbrowse.com/developer-tools/smoothcsv?ref=github) | Free CSV editor for Mac that opens huge files and runs SQL queries | Free |
 | [SnippetsLab](https://macbrowse.com/developer-tools/snippetslab?ref=github) | Code snippet manager for Mac with Markdown notes and iCloud sync | Free |
 | [SpaceWise](https://macbrowse.com/developer-tools/spacewise?ref=github) | Disk cleaner for Mac developers: node\_modules, Docker, Xcode and AI model caches | Freemium |
@@ -177,6 +179,7 @@ The best apps for your Mac, hand-picked and sorted by the same categories as the
 | [VMPal](https://macbrowse.com/developer-tools/vmpal?ref=github) | GPU-accelerated virtual machines for Mac with AI agent support. | Free |
 | [Voiden](https://macbrowse.com/developer-tools/voiden?ref=github) | Offline, Git-friendly API client for Mac with docs and requests in one file | Free |
 | [Waku](https://macbrowse.com/developer-tools/waku?ref=github) | Native Mac app to run Claude Code, Codex and other coding agents in one place | Free |
+| [Warashi](https://macbrowse.com/utilities/warashi?ref=github) | Warashi is the spirit that looks after your Mac: one quiet menu bar app for Apple silicon | Freemium |
 | [Warmy](https://macbrowse.com/developer-tools/warmy?ref=github) | Stretch your Claude Code plan by keeping the right chats warm | Paid |
 | [WebSocket Client](https://macbrowse.com/developer-tools/websocket-client?ref=github) | Free WebSocket testing tool for Mac that stays out of your way | Free |
 | [WezTerm](https://macbrowse.com/developer-tools/wezterm?ref=github) | Free GPU-accelerated terminal emulator and multiplexer for Mac | Free |
@@ -443,6 +446,7 @@ The best apps for your Mac, hand-picked and sorted by the same categories as the
 | [Unboom](https://macbrowse.com/music/unboom?ref=github) | Menu bar app for Mac that tames boomy bass from your room on your speakers | Freemium |
 | [Vespertine](https://macbrowse.com/music/vespertine?ref=github) | Free open-source Mac music player for surround and hi-res audio. | Free |
 | [VinylStudio](https://macbrowse.com/music/vinylstudio?ref=github) | Record vinyl and cassette tapes to digital files and CDs on your Mac | Paid |
+| [VolumeKeys](https://macbrowse.com/music/volumekeys?ref=github) | Mac volume keys for audio interfaces and displays | Paid |
 | [WoodSynt](https://macbrowse.com/music/woodsynt?ref=github) | Four-layer synthesizer plugin for Mac with MPE, AU, VST3 and AAX support | Paid |
 
 [All Music apps →](https://macbrowse.com/music?ref=github)
@@ -577,6 +581,7 @@ The best apps for your Mac, hand-picked and sorted by the same categories as the
 | [ClingSpace](https://macbrowse.com/productivity/clingspace?ref=github) | Local-first project workspace for Mac to gather files in one Space | Paid |
 | [Clipboard AI](https://macbrowse.com/productivity/clipboard-ai?ref=github) | A clipboard manager for macOS with on-device AI. | Freemium |
 | [Clipture](https://macbrowse.com/productivity/clipture?ref=github) | Mac screenshot tool — capture, annotate, scroll, read text and translate it. | Freemium |
+| [CopyShelf](https://macbrowse.com/productivity/copyshelf?ref=github) | A clipboard manager that sorts what you copy into tabs: text, images, links and files. | Freemium |
 | [Cotabby](https://macbrowse.com/productivity/cotabby?ref=github) | Private AI autocomplete for Mac that suggests text in almost any app | Free |
 | [Cozy](https://macbrowse.com/productivity/cozy?ref=github) | Private journal app for Mac that keeps entries on your device as plain files | Paid |
 | [Craft](https://macbrowse.com/productivity/craft?ref=github) | Note-taking and writing app for Mac that syncs across your devices | Paid |
@@ -605,6 +610,7 @@ The best apps for your Mac, hand-picked and sorted by the same categories as the
 | [EnviousWispr](https://macbrowse.com/productivity/enviouswispr?ref=github) | Free, private AI dictation for Mac that types polished text into any app | Free |
 | [Epilude](https://macbrowse.com/productivity/epilude?ref=github) | Voice dictation for Mac that types formatted text into any app | Freemium |
 | [Everabyte](https://macbrowse.com/productivity/everabyte?ref=github) | Store, share and protect your files with layered encryption within the infrastructure. | Freemium |
+| [Everything Since](https://macbrowse.com/productivity/everything-since?ref=github) | Notes, files, tasks and a journal for each project, on your Mac. | Freemium |
 | [ExtraBar](https://macbrowse.com/productivity/extrabar?ref=github) | Build a custom menu bar for Mac with apps, deep links, shortcuts and scripts | Paid |
 | [ExtraDock](https://macbrowse.com/productivity/extradock?ref=github) | Create unlimited custom docks for macOS. | Paid |
 | [Fantastical](https://macbrowse.com/productivity/fantastical?ref=github) | Calendar app for Mac that turns plain sentences into events and reminders | Paid |
@@ -646,6 +652,7 @@ The best apps for your Mac, hand-picked and sorted by the same categories as the
 | [Lettera](https://macbrowse.com/productivity/lettera?ref=github) | Native Markdown editor for Mac that opens single files or whole folders | Free |
 | [Letterly](https://macbrowse.com/productivity/letterly?ref=github) | Dictation and AI note tool for Mac that turns speech into text | Freemium |
 | [LocArk](https://macbrowse.com/productivity/locark?ref=github) | Local-first notes and passwords; Pro kanban and mind maps | Freemium |
+| [Lockit](https://macbrowse.com/utilities/lockit?ref=github) | A password manager for Mac with passkeys, codes and AutoFill, end-to-end encrypted. | Freemium |
 | [Locus](https://macbrowse.com/productivity/locus?ref=github) | Private, offline notes app for Mac built as a quiet Notion alternative | Freemium |
 | [Loomscript](https://macbrowse.com/productivity/loomscript?ref=github) | AI novel writing app for Mac that runs entirely on your own machine | Free |
 | [LucidBit](https://macbrowse.com/productivity/lucidbit?ref=github) | Clipboard history manager for Mac with on-device privacy | Paid |
@@ -663,7 +670,7 @@ The best apps for your Mac, hand-picked and sorted by the same categories as the
 | [Marklet](https://macbrowse.com/productivity/marklet?ref=github) | Native Markdown editor for Mac that formats your writing as you type | Paid |
 | [MarkViewer](https://macbrowse.com/productivity/markviewer?ref=github) | Free Markdown viewer and editor for Mac with live WYSIWYG preview | Free |
 | [MaxBulk Mailer](https://macbrowse.com/productivity/bulk-email-software-for-macos-and-ms-windows?ref=github) | Bulk email and newsletter software for Mac with mail merge and your own SMTP server | Paid |
-| [Meldom](https://macbrowse.com/developer-tools/meldom?ref=github) | Run your AI coding agents as one team, in parallel | Paid |
+| [Meldom](https://macbrowse.com/developer-tools/meldom?ref=github) | Your AI coding agents, working as one team. | Paid |
 | [Memfind](https://macbrowse.com/utilities/memfind?ref=github) | Type what you remember about a file and Memfind finds it on your Mac | Paid |
 | [Midmap](https://macbrowse.com/productivity/midmap?ref=github) | AI collaboration board for Mac that runs locally with agents. | Freemium |
 | [MightyBench](https://macbrowse.com/productivity/mightybench?ref=github) | 105 private Mac tools for video, audio, PDFs, images and AI | Paid |
@@ -680,7 +687,7 @@ The best apps for your Mac, hand-picked and sorted by the same categories as the
 | [Notch Dog](https://macbrowse.com/productivity/notch-dog?ref=github) | A Pomodoro timer that lives in your Mac's notch, with a pet for company | Freemium |
 | [Notch Focus Timer](https://macbrowse.com/productivity/notch-focus-timer?ref=github) | Focus timer for Mac that wraps its progress around the MacBook notch | Free |
 | [NotchBuddy: Notch Pet & Tools](https://macbrowse.com/productivity/notchbuddy-notch-pet-tools?ref=github) | A notch pet plus focus timer, music controls and sales alerts for MacBook | Freemium |
-| [NotchClippy](https://macbrowse.com/productivity/notchclippy?ref=github) | Clipboard, screenshots, notes and files in your Mac's notch | Paid |
+| [NotchClippy](https://macbrowse.com/productivity/notchclippy?ref=github) | A notch for every kind of Mac user. Pick a pack for your day | Paid |
 | [NotchDodo](https://macbrowse.com/productivity/notchdodo?ref=github) | Turn your MacBook notch into a Dynamic Island-style control panel. | Paid |
 | [NotchLingo](https://macbrowse.com/productivity/notchlingo?ref=github) | Screenshots copied instantly, 4× lighter — plus clipboard history in your notch | Subscription |
 | [NotchOne](https://macbrowse.com/developer-tools/notchone?ref=github) | See every Claude Code, Codex, Copilot and Cursor session in your Mac's notch. | Paid |
@@ -701,6 +708,7 @@ The best apps for your Mac, hand-picked and sorted by the same categories as the
 | [Oh My Notes](https://macbrowse.com/productivity/oh-my-notes?ref=github) | Floating notes and to-dos that stay on top of every window on your Mac | Freemium |
 | [Ollamac Pro](https://macbrowse.com/productivity/ollamac-pro?ref=github) | Native Ollama chat for your Mac | Paid |
 | [OmuType for Mac](https://macbrowse.com/productivity/omutype-for-mac?ref=github) | Cangjie & Cantonese voice typing for Mac, English mixed in | Freemium |
+| [One Tool](https://macbrowse.com/productivity/one-tool?ref=github) | 30 free, open-source file tools for your Mac. | Free |
 | [Open in Office](https://macbrowse.com/productivity/open-in-office?ref=github) | Double-click Office files on your Mac to open them in Microsoft 365 Online | Free |
 | [OpenMeet](https://macbrowse.com/productivity/openmeet?ref=github) | Voice typing in any app on Mac with AI meeting notes. | Freemium |
 | [OpenMessage](https://macbrowse.com/productivity/openmessage?ref=github) | Local-first messaging inbox for Mac unifying Google Messages, WhatsApp and Signal | Free |
@@ -729,6 +737,7 @@ The best apps for your Mac, hand-picked and sorted by the same categories as the
 | [Refine](https://macbrowse.com/productivity/refine?ref=github) | Offline grammar checker for Mac that rewrites and translates in any app | Freemium |
 | [Reflect](https://macbrowse.com/productivity/reflect?ref=github) | Local-first note-taking app for Mac with backlinks. | Free |
 | [Remindly](https://macbrowse.com/productivity/remindly?ref=github) | Catch the thought, get back to work. | Freemium |
+| [Reopen](https://macbrowse.com/productivity/reopen?ref=github) | PDF to Excel and Word, with the printed totals checked. | Freemium |
 | [ReplayFlow](https://macbrowse.com/productivity/replayflow?ref=github) | Screen recorder for Mac with click highlights, keystroke overlays and live zoom | Paid |
 | [RewriteBar](https://macbrowse.com/productivity/rewritebar?ref=github) | AI writing assistant for the Mac menu bar that fixes grammar and rewrites text in any app | Paid |
 | [Ribbon](https://macbrowse.com/productivity/ribbon?ref=github) | A scrolling window manager for Mac. | Paid |
@@ -892,6 +901,7 @@ The best apps for your Mac, hand-picked and sorted by the same categories as the
 | [Cocon – Ambient Focus for Work](https://macbrowse.com/utilities/cocon-ambient-focus-for-work?ref=github) | Ambient focus for Mac: calm ambient scenes behind windows in a menu-bar app. | Free |
 | [Convertessa](https://macbrowse.com/utilities/convertessa?ref=github) | Offline file converter for Mac covering images, audio, video, docs and eBooks | Paid |
 | [CopyPasta](https://macbrowse.com/utilities/copypasta?ref=github) | A private clipboard manager for Mac that pops out of the notch | Paid |
+| [CopyShelf](https://macbrowse.com/productivity/copyshelf?ref=github) | A clipboard manager that sorts what you copy into tabs: text, images, links and files. | Freemium |
 | [CreateFiles+](https://macbrowse.com/utilities/createfiles?ref=github) | Add a Create New File command to Finder on your Mac | Paid |
 | [CrossDesk](https://macbrowse.com/utilities/crossdesk?ref=github) | Switch your Magic Keyboard, mouse and trackpad between Macs in one click | Free |
 | [CrossOver](https://macbrowse.com/utilities/crossover?ref=github) | Run Windows apps on your Mac without a Windows license or virtual machine | Paid |
@@ -970,10 +980,11 @@ The best apps for your Mac, hand-picked and sorted by the same categories as the
 | [Lidnight](https://macbrowse.com/utilities/lidnight?ref=github) | AI-era Mac command center in a menu-bar app for Mac | Freemium |
 | [LinearMouse](https://macbrowse.com/utilities/linearmouse?ref=github) | Free mouse and trackpad customization tool for Mac scrolling and speed | Free |
 | [Little Doors: Christmas](https://macbrowse.com/lifestyle/little-doors-christmas?ref=github) | A Christmas advent calendar that lives in your Mac's menu bar | Paid |
+| [Lo-Rain](https://macbrowse.com/utilities/lo-rain?ref=github) | Animated wallpapers and ambient sound for macOS | Paid |
 | [Local Commander](https://macbrowse.com/utilities/local-commander?ref=github) | AI-powered remote control for Mac across multiple machines. | Freemium |
 | [LocalFlow](https://macbrowse.com/utilities/localflow?ref=github) | Private dictation on macOS that runs entirely on-device | Free |
 | [LocalVoice](https://macbrowse.com/utilities/localvoice?ref=github) | Transcribe audio and video on macOS locally without uploading files. | Paid |
-| [Lockit](https://macbrowse.com/utilities/lockit?ref=github) | Zero-knowledge password manager for Mac with an all-in-one vault and AutoFill. | Freemium |
+| [Lockit](https://macbrowse.com/utilities/lockit?ref=github) | A password manager for Mac with passkeys, codes and AutoFill, end-to-end encrypted. | Freemium |
 | [Lounge](https://macbrowse.com/utilities/lounge?ref=github) | A macOS menu bar manager that hides and organizes icons. | Subscription |
 | [LuckGrib](https://macbrowse.com/utilities/luckgrib?ref=github) | GRIB viewer and weather routing app for sailors and forecasters on Mac | Free |
 | [Lynx Download Manager](https://macbrowse.com/utilities/lynx-download-manager?ref=github) | Fast download manager for Mac that lives in the MacBook notch | Freemium |
@@ -992,6 +1003,7 @@ The best apps for your Mac, hand-picked and sorted by the same categories as the
 | [Macs Fan Control](https://macbrowse.com/utilities/macs-fan-control?ref=github) | Fan control and temperature monitoring for Mac, built for quiet and cool | Free |
 | [macUSB](https://macbrowse.com/utilities/macusb?ref=github) | Free bootable USB installer maker for Mac with a guided, step-by-step flow | Free |
 | [MacZentra](https://macbrowse.com/utilities/maczentra?ref=github) | All-in-one Mac storage solution: scan 256 GB in ~15 sec, Trash first | Paid |
+| [Magic Dock](https://macbrowse.com/utilities/magic-dock?ref=github) | A customizable Mac Dock with widgets, themes and workspaces | Paid |
 | [MagicGlance](https://macbrowse.com/utilities/magicglance?ref=github) | Magic Keyboard, Mouse and Trackpad battery levels in your Mac menu bar | Paid |
 | [Manico](https://macbrowse.com/utilities/manico?ref=github) | Keyboard app launcher and switcher for Mac using Option plus a number | Free |
 | [Memfind](https://macbrowse.com/utilities/memfind?ref=github) | Type what you remember about a file and Memfind finds it on your Mac | Paid |
@@ -1023,6 +1035,7 @@ The best apps for your Mac, hand-picked and sorted by the same categories as the
 | [NotePorter](https://macbrowse.com/utilities/noteporter?ref=github) | Local MCP server for Apple Notes on macOS with AI integrations. | Paid |
 | [NoteRescue 2](https://macbrowse.com/utilities/noterescue-2?ref=github) | Find what is missing from Notes, Contacts, Safari and more | Freemium |
 | [OmniWM](https://macbrowse.com/utilities/omniwm?ref=github) | Free, open-source tiling window manager for macOS with scrolling columns | Free |
+| [One Tool](https://macbrowse.com/productivity/one-tool?ref=github) | 30 free, open-source file tools for your Mac. | Free |
 | [OneMacApp](https://macbrowse.com/utilities/onemacapp?ref=github) | All-in-one Mac tools for video, audio, images and PDFs | Paid |
 | [OpenIn](https://macbrowse.com/utilities/openin?ref=github) | URL routing for Mac: route links and files to your chosen apps. | Paid |
 | [OpenLogi](https://macbrowse.com/utilities/openlogi?ref=github) | Free Logitech Options+ alternative for Mac with no account or telemetry | Free |
@@ -1135,6 +1148,8 @@ The best apps for your Mac, hand-picked and sorted by the same categories as the
 | [Vivid Walls](https://macbrowse.com/utilities/vivid-walls?ref=github) | Animated live wallpapers for Mac, including Wallpaper Engine scenes | Paid |
 | [Vivid: Screen Brightness Boost](https://macbrowse.com/utilities/vivid-screen-brightness-boost?ref=github) | Make your MacBook Pro screen brighter than its usual maximum | Freemium |
 | [Voice Recorder, Voice Memos](https://macbrowse.com/utilities/voice-recorder-voice-memos?ref=github) | Voice recorder for Mac with offline transcription and cross-device syncing. | Subscription |
+| [VolumeKeys](https://macbrowse.com/music/volumekeys?ref=github) | Mac volume keys for audio interfaces and displays | Paid |
+| [Warashi](https://macbrowse.com/utilities/warashi?ref=github) | Warashi is the spirit that looks after your Mac: one quiet menu bar app for Apple silicon | Freemium |
 | [WattMate](https://macbrowse.com/utilities/wattmate?ref=github) | Per-app power usage for Mac with minutes saved estimates | Freemium |
 | [Watts](https://macbrowse.com/utilities/watts?ref=github) | Battery health and charger details in your MacBook menu bar | Paid |
 | [WhatSize](https://macbrowse.com/utilities/whatsize?ref=github) | Free disk space analyzer for Mac that finds what is filling your drive | Free |
