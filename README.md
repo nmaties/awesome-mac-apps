@@ -737,6 +737,7 @@ The best apps for your Mac, hand-picked and sorted by the same categories as the
 | [Refine](https://macbrowse.com/productivity/refine?ref=github) | Offline grammar checker for Mac that rewrites and translates in any app | Freemium |
 | [Reflect](https://macbrowse.com/productivity/reflect?ref=github) | Local-first note-taking app for Mac with backlinks. | Free |
 | [Remindly](https://macbrowse.com/productivity/remindly?ref=github) | Catch the thought, get back to work. | Freemium |
+| [ReMynd](https://remyndai.com) | macOS app that gives your computer local photographic memory for you and your AI agents, with local audio transcription and MCP support | Freemium |
 | [Reopen](https://macbrowse.com/productivity/reopen?ref=github) | PDF to Excel and Word, with the printed totals checked. | Freemium |
 | [ReplayFlow](https://macbrowse.com/productivity/replayflow?ref=github) | Screen recorder for Mac with click highlights, keystroke overlays and live zoom | Paid |
 | [RewriteBar](https://macbrowse.com/productivity/rewritebar?ref=github) | AI writing assistant for the Mac menu bar that fixes grammar and rewrites text in any app | Paid |
